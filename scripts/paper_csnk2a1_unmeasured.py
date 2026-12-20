@@ -4,8 +4,8 @@ usage: python3 scripts/paper_csnk2a1_unmeasured.py [outfile.json]
 
 Pulls every ClinVar germline Pathogenic / Likely pathogenic record for CSNK2A1
 from NCBI E-utilities, reduces them to distinct protein changes, and subtracts
-the two published sets of variants whose CK2alpha catalytic activity has been
-measured.  Writes a JSON snapshot with the VCV accessions used, so the run is
+the published sets of variants whose CK2alpha function has been measured (five
+studies; the sets themselves are the module constants below).  Writes a JSON snapshot with the VCV accessions used, so the run is
 reproducible and auditable after ClinVar moves on.
 
 Measured sets are transcribed by hand from the primary sources and are the only
@@ -20,6 +20,11 @@ hand-entered data here:
              paywalled.  Figure 5C axis labels print I174M as "Y174M" and P231R
              as "F231R"; both are typographic and are transcribed here as the
              variants named in Figure 4A and in the text.
+  HER_2026       Drosophila phenotypes, bioRxiv 2026.
+  HASSETT_2024   zebrafish survival and morphology, bioRxiv 2024.
+  LOUKIL_2021    MEF centrosomal recruitment and cilia phenotypes, PNAS 2021.
+
+  Each constant carries its own provenance comment at the point of definition.
 """
 import datetime
 import json
@@ -52,6 +57,15 @@ HER_2026 = "R47Q R80C K198R Y50C S51R D175G R312W".split()
 # 72 hpf.  The Results name D156E, K198R, R47G, Y50C and R191*; the Methods
 # print R47Q where the Results print R47G, so both are included.
 HASSETT_2024 = "R47G R47Q Y50C D156E K198R R191*".split()
+
+# Loukil et al., PNAS 2021 (PMID 33846249, PMC8072220), Fig. 7 and Methods -
+# mouse Csnk2a1 carrying the human OCNDS substitutions R80H, D156H and R191Q,
+# stably expressed in wild-type MEFs and scored for centrosomal recruitment,
+# cilia frequency and abnormal-cilia percentage; the WT-versus-variant
+# comparison on abnormal cilia is significant for all three (D156H P = 0.0334).
+# The constructs are mouse protein; these three residues are identical in the
+# human and mouse sequences.
+LOUKIL_2021 = "R80H D156H R191Q".split()
 
 # the five residues Gast et al. excluded on a stated presumption of complete
 # loss of function, quoted in the paper's Methods
@@ -140,7 +154,7 @@ def main(outfile):
 
     clinvar = set(by_variant)
     measured = (set(GAST_2026) | set(DOM_2021) | set(HER_2026)
-                | set(HASSETT_2024))
+                | set(HASSETT_2024) | set(LOUKIL_2021))
     missense = {v for v in clinvar if not v.endswith("*")}
     truncating = {v for v in clinvar if v.endswith("*")}
     unmeasured_missense = order(missense - measured)
@@ -156,6 +170,9 @@ def main(outfile):
         "clinvar_truncating": len(truncating),
         "measured_gast_2026": order(GAST_2026),
         "measured_dominguez_2021": order(DOM_2021),
+        "measured_her_2026": order(HER_2026),
+        "measured_hassett_2024": order(HASSETT_2024),
+        "measured_loukil_2021": order(LOUKIL_2021),
         "measured_union": len(measured),
         "measured_in_both_studies": order(set(GAST_2026) & set(DOM_2021)),
         "clinvar_measured": order(clinvar & measured),
@@ -176,7 +193,7 @@ def main(outfile):
     print(f"distinct protein changes: {result['clinvar_protein_changes']} "
           f"({result['clinvar_missense']} missense, "
           f"{result['clinvar_truncating']} truncating)")
-    print(f"measured anywhere (union of the three studies): {result['measured_union']}; "
+    print(f"measured anywhere (union of the five studies): {result['measured_union']}; "
           f"of the ClinVar set: {len(result['clinvar_measured'])}")
     print(f"unmeasured missense: {len(unmeasured_missense)}")
     print(f"unmeasured truncating: {len(unmeasured_truncating)}")

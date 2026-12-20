@@ -1,6 +1,6 @@
 {
  "query": "CSNK2A1[gene] AND (\"clinsig pathogenic\"[Properties] OR \"clinsig likely pathogenic\"[Properties])",
- "accessed_utc": "2026-12-20T16:33:49.599848+00:00",
+ "accessed_utc": "2026-12-20T17:16:21.954565+00:00",
  "clinvar_records": 141,
  "clinvar_protein_changes": 64,
  "clinvar_missense": 45,
@@ -66,7 +66,29 @@
   "R312Q",
   "R312W"
  ],
- "measured_union": 53,
+ "measured_her_2026": [
+  "R47Q",
+  "Y50C",
+  "S51R",
+  "R80C",
+  "D175G",
+  "K198R",
+  "R312W"
+ ],
+ "measured_hassett_2024": [
+  "R47G",
+  "R47Q",
+  "Y50C",
+  "D156E",
+  "R191*",
+  "K198R"
+ ],
+ "measured_loukil_2021": [
+  "R80H",
+  "D156H",
+  "R191Q"
+ ],
+ "measured_union": 54,
  "measured_in_both_studies": [
   "E27K",
   "V73E",
@@ -86,6 +108,7 @@
   "S51R",
   "E52K",
   "D156E",
+  "D156H",
   "D175G",
   "G177S",
   "E180K",
@@ -109,7 +132,6 @@
   "S51P",
   "E81A",
   "D156G",
-  "D156H",
   "D156Y",
   "K158N",
   "K158R",
@@ -174,6 +196,7 @@
  "presumption_variants_measured": [
   "S51R",
   "D156E",
+  "D156H",
   "D175G"
  ],
  "presumption_variants_unmeasured": [
@@ -181,7 +204,6 @@
   "S51N",
   "S51P",
   "D156G",
-  "D156H",
   "D156Y",
   "K158N",
   "K158R",
