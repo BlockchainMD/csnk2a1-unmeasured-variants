@@ -1,0 +1,2082 @@
+{
+ "query": "CSNK2A1[gene] AND (\"clinsig pathogenic\"[Properties] OR \"clinsig likely pathogenic\"[Properties])",
+ "accessed_utc": "2026-12-20T16:33:49.599848+00:00",
+ "clinvar_records": 141,
+ "clinvar_protein_changes": 64,
+ "clinvar_missense": 45,
+ "clinvar_truncating": 19,
+ "measured_gast_2026": [
+  "N16I",
+  "R21Q",
+  "E27K",
+  "Y39C",
+  "Y39S",
+  "G46V",
+  "G48S",
+  "Y50N",
+  "E52K",
+  "V53L",
+  "V66L",
+  "L70P",
+  "L70R",
+  "V73E",
+  "T127M",
+  "C147Y",
+  "M153R",
+  "I174M",
+  "G177S",
+  "L178W",
+  "E180K",
+  "R191P",
+  "A193P",
+  "S194F",
+  "S194P",
+  "R195P",
+  "R195Q",
+  "Y196C",
+  "F197I",
+  "K198R",
+  "K198T",
+  "G199D",
+  "D214V",
+  "S217N",
+  "A223E",
+  "P231R",
+  "Q241E",
+  "E264D",
+  "E282K",
+  "R312Q",
+  "R312W",
+  "R333*"
+ ],
+ "measured_dominguez_2021": [
+  "E27K",
+  "R47G",
+  "R47Q",
+  "Y50F",
+  "S51R",
+  "V73E",
+  "R80H",
+  "I174M",
+  "D175G",
+  "R191Q",
+  "F197I",
+  "K198R",
+  "P231R",
+  "R312Q",
+  "R312W"
+ ],
+ "measured_union": 53,
+ "measured_in_both_studies": [
+  "E27K",
+  "V73E",
+  "I174M",
+  "F197I",
+  "K198R",
+  "P231R",
+  "R312Q",
+  "R312W"
+ ],
+ "clinvar_measured": [
+  "E27K",
+  "R47G",
+  "R47Q",
+  "G48S",
+  "Y50C",
+  "S51R",
+  "E52K",
+  "D156E",
+  "D175G",
+  "G177S",
+  "E180K",
+  "R191Q",
+  "S194F",
+  "S194P",
+  "R195P",
+  "K198R",
+  "A223E",
+  "R312Q",
+  "R312W",
+  "R333*"
+ ],
+ "unmeasured_missense": [
+  "M1V",
+  "R47P",
+  "G48D",
+  "Y50S",
+  "S51I",
+  "S51N",
+  "S51P",
+  "E81A",
+  "D156G",
+  "D156H",
+  "D156Y",
+  "K158N",
+  "K158R",
+  "H160R",
+  "N161D",
+  "D175A",
+  "D175N",
+  "D175V",
+  "W176R",
+  "G177A",
+  "G177D",
+  "V192I",
+  "F197V",
+  "W216R",
+  "F233S",
+  "G235V"
+ ],
+ "unmeasured_truncating": [
+  "R21*",
+  "W24*",
+  "W33*",
+  "Y39*",
+  "R43*",
+  "R47*",
+  "R107*",
+  "L128*",
+  "R134*",
+  "R172*",
+  "Y182*",
+  "Q207*",
+  "Y261*",
+  "R278*",
+  "R280*",
+  "Q290*",
+  "R306*",
+  "Y307*"
+ ],
+ "presumption_residues": [
+  "Ser51",
+  "Asp156",
+  "Lys158",
+  "Asn161",
+  "Asp175"
+ ],
+ "presumption_variants_in_clinvar": [
+  "S51I",
+  "S51N",
+  "S51P",
+  "S51R",
+  "D156E",
+  "D156G",
+  "D156H",
+  "D156Y",
+  "K158N",
+  "K158R",
+  "N161D",
+  "D175A",
+  "D175G",
+  "D175N",
+  "D175V"
+ ],
+ "presumption_variants_measured": [
+  "S51R",
+  "D156E",
+  "D175G"
+ ],
+ "presumption_variants_unmeasured": [
+  "S51I",
+  "S51N",
+  "S51P",
+  "D156G",
+  "D156H",
+  "D156Y",
+  "K158N",
+  "K158R",
+  "N161D",
+  "D175A",
+  "D175N",
+  "D175V"
+ ],
+ "accessions_by_variant": {
+  "M1V": [
+   "VCV000619015"
+  ],
+  "R21*": [
+   "VCV001801973"
+  ],
+  "W24*": [
+   "VCV001012469"
+  ],
+  "E27K": [
+   "VCV003375742"
+  ],
+  "W33*": [
+   "VCV004944085"
+  ],
+  "Y39*": [
+   "VCV001320139"
+  ],
+  "R43*": [
+   "VCV001709571"
+  ],
+  "R47*": [
+   "VCV003359031"
+  ],
+  "R47G": [
+   "VCV000280816"
+  ],
+  "R47P": [
+   "VCV004235181"
+  ],
+  "R47Q": [
+   "VCV000224796"
+  ],
+  "G48D": [
+   "VCV001687213"
+  ],
+  "G48S": [
+   "VCV001675245"
+  ],
+  "Y50C": [
+   "VCV000432689"
+  ],
+  "Y50S": [
+   "VCV000224800"
+  ],
+  "S51I": [
+   "VCV004282412"
+  ],
+  "S51N": [
+   "VCV002506470"
+  ],
+  "S51P": [
+   "VCV001992315"
+  ],
+  "S51R": [
+   "VCV000559896",
+   "VCV003340574"
+  ],
+  "E52K": [
+   "VCV000976763"
+  ],
+  "E81A": [
+   "VCV002443592"
+  ],
+  "R107*": [
+   "VCV001297057"
+  ],
+  "L128*": [
+   "VCV000985219"
+  ],
+  "R134*": [
+   "VCV001327181"
+  ],
+  "D156E": [
+   "VCV000421395"
+  ],
+  "D156G": [
+   "VCV003774820"
+  ],
+  "D156H": [
+   "VCV000619014"
+  ],
+  "D156Y": [
+   "VCV000984880"
+  ],
+  "K158N": [
+   "VCV003899397"
+  ],
+  "K158R": [
+   "VCV001172788"
+  ],
+  "H160R": [
+   "VCV000975528"
+  ],
+  "N161D": [
+   "VCV001033457"
+  ],
+  "R172*": [
+   "VCV004880551"
+  ],
+  "D175A": [
+   "VCV003391482"
+  ],
+  "D175G": [
+   "VCV000224799"
+  ],
+  "D175N": [
+   "VCV002504560"
+  ],
+  "D175V": [
+   "VCV003897634"
+  ],
+  "W176R": [
+   "VCV000545062"
+  ],
+  "G177A": [
+   "VCV004849517"
+  ],
+  "G177D": [
+   "VCV001685288"
+  ],
+  "G177S": [
+   "VCV000522077"
+  ],
+  "E180K": [
+   "VCV004531756"
+  ],
+  "Y182*": [
+   "VCV004849518"
+  ],
+  "R191Q": [
+   "VCV002663860"
+  ],
+  "V192I": [
+   "VCV004944078"
+  ],
+  "S194F": [
+   "VCV004082413"
+  ],
+  "S194P": [
+   "VCV003255564"
+  ],
+  "R195P": [
+   "VCV001700219"
+  ],
+  "F197V": [
+   "VCV003899537"
+  ],
+  "K198R": [
+   "VCV000224790"
+  ],
+  "Q207*": [
+   "VCV004293509"
+  ],
+  "W216R": [
+   "VCV004687818"
+  ],
+  "A223E": [
+   "VCV004944075"
+  ],
+  "F233S": [
+   "VCV003897872"
+  ],
+  "G235V": [
+   "VCV001992354"
+  ],
+  "Y261*": [
+   "VCV000521073"
+  ],
+  "R278*": [
+   "VCV001690320"
+  ],
+  "R280*": [
+   "VCV001329650"
+  ],
+  "Q290*": [
+   "VCV003775627"
+  ],
+  "R306*": [
+   "VCV001334752"
+  ],
+  "Y307*": [
+   "VCV001186816"
+  ],
+  "R312Q": [
+   "VCV001328596"
+  ],
+  "R312W": [
+   "VCV000984881"
+  ],
+  "R333*": [
+   "VCV000989368"
+  ]
+ },
+ "records": [
+  {
+   "uid": "5043373",
+   "accession": "VCV005043373",
+   "title": "NM_177559.3(CSNK2A1):c.237dup (p.Arg80fs)",
+   "variant_type": "Duplication",
+   "classification": "Pathogenic",
+   "review_status": "criteria provided, single submitter",
+   "last_evaluated": "2026/11/03 00:00",
+   "variation_set": [
+    "NM_177559.3(CSNK2A1):c.237dup (p.Arg80fs)"
+   ]
+  },
+  {
+   "uid": "4944085",
+   "accession": "VCV004944085",
+   "title": "NM_177559.3(CSNK2A1):c.99G>A (p.Trp33Ter)",
+   "variant_type": "single nucleotide variant",
+   "classification": "Pathogenic",
+   "review_status": "criteria provided, single submitter",
+   "last_evaluated": "2022/07/25 00:00",
+   "variation_set": [
+    "NM_177559.3(CSNK2A1):c.99G>A (p.Trp33Ter)"
+   ]
+  },
+  {
+   "uid": "4944078",
+   "accession": "VCV004944078",
+   "title": "NM_177559.3(CSNK2A1):c.574G>A (p.Val192Ile)",
+   "variant_type": "single nucleotide variant",
+   "classification": "Likely pathogenic",
+   "review_status": "criteria provided, single submitter",
+   "last_evaluated": "2021/09/15 00:00",
+   "variation_set": [
+    "NM_177559.3(CSNK2A1):c.574G>A (p.Val192Ile)"
+   ]
+  },
+  {
+   "uid": "4944075",
+   "accession": "VCV004944075",
+   "title": "NM_177559.3(CSNK2A1):c.668C>A (p.Ala223Glu)",
+   "variant_type": "single nucleotide variant",
+   "classification": "Likely pathogenic",
+   "review_status": "criteria provided, single submitter",
+   "last_evaluated": "2021/12/02 00:00",
+   "variation_set": [
+    "NM_177559.3(CSNK2A1):c.668C>A (p.Ala223Glu)"
+   ]
+  },
+  {
+   "uid": "4886955",
+   "accession": "VCV004886955",
+   "title": "NM_177559.3(CSNK2A1):c.857del (p.His286fs)",
+   "variant_type": "Deletion",
+   "classification": "Likely pathogenic",
+   "review_status": "criteria provided, single submitter",
+   "last_evaluated": "2026/08/28 00:00",
+   "variation_set": [
+    "NM_177559.3(CSNK2A1):c.857del (p.His286fs)"
+   ]
+  },
+  {
+   "uid": "4884222",
+   "accession": "VCV004884222",
+   "title": "NM_177559.3(CSNK2A1):c.967del (p.Tyr323fs)",
+   "variant_type": "Deletion",
+   "classification": "Likely pathogenic",
+   "review_status": "criteria provided, single submitter",
+   "last_evaluated": "2026/01/03 00:00",
+   "variation_set": [
+    "NM_177559.3(CSNK2A1):c.967del (p.Tyr323fs)"
+   ]
+  },
+  {
+   "uid": "4884221",
+   "accession": "VCV004884221",
+   "title": "NM_177559.3(CSNK2A1):c.254dup (p.Leu85fs)",
+   "variant_type": "Duplication",
+   "classification": "Likely pathogenic",
+   "review_status": "criteria provided, single submitter",
+   "last_evaluated": "2025/09/24 00:00",
+   "variation_set": [
+    "NM_177559.3(CSNK2A1):c.254dup (p.Leu85fs)"
+   ]
+  },
+  {
+   "uid": "4880551",
+   "accession": "VCV004880551",
+   "title": "NM_177559.3(CSNK2A1):c.514C>T (p.Arg172Ter)",
+   "variant_type": "single nucleotide variant",
+   "classification": "Likely pathogenic",
+   "review_status": "criteria provided, single submitter",
+   "last_evaluated": "2025/09/15 00:00",
+   "variation_set": [
+    "NM_177559.3(CSNK2A1):c.514C>T (p.Arg172Ter)"
+   ]
+  },
+  {
+   "uid": "4871846",
+   "accession": "VCV004871846",
+   "title": "GRCh38/hg38 20p13(chr20:421494-500975)x1",
+   "variant_type": "copy number loss",
+   "classification": "Likely pathogenic",
+   "review_status": "criteria provided, single submitter",
+   "last_evaluated": "2026/07/20 00:00",
+   "variation_set": [
+    "GRCh38/hg38 20p13(chr20:421494-500975)x1"
+   ]
+  },
+  {
+   "uid": "4849518",
+   "accession": "VCV004849518",
+   "title": "NM_177559.3(CSNK2A1):c.546T>G (p.Tyr182Ter)",
+   "variant_type": "single nucleotide variant",
+   "classification": "Pathogenic",
+   "review_status": "criteria provided, single submitter",
+   "last_evaluated": "1/01/01 00:00",
+   "variation_set": [
+    "NM_177559.3(CSNK2A1):c.546T>G (p.Tyr182Ter)"
+   ]
+  },
+  {
+   "uid": "4849517",
+   "accession": "VCV004849517",
+   "title": "NM_177559.3(CSNK2A1):c.530G>C (p.Gly177Ala)",
+   "variant_type": "single nucleotide variant",
+   "classification": "Likely pathogenic",
+   "review_status": "criteria provided, single submitter",
+   "last_evaluated": "1/01/01 00:00",
+   "variation_set": [
+    "NM_177559.3(CSNK2A1):c.530G>C (p.Gly177Ala)"
+   ]
+  },
+  {
+   "uid": "4820252",
+   "accession": "VCV004820252",
+   "title": "GRCh37/hg19 20p13(chr20:61568-1700861)x1",
+   "variant_type": "copy number loss",
+   "classification": "Pathogenic",
+   "review_status": "criteria provided, single submitter",
+   "last_evaluated": "2026/03/28 00:00",
+   "variation_set": [
+    "GRCh37/hg19 20p13(chr20:61568-1700861)x1"
+   ]
+  },
+  {
+   "uid": "4819106",
+   "accession": "VCV004819106",
+   "title": "NM_177559.3(CSNK2A1):c.254del (p.Leu85fs)",
+   "variant_type": "Deletion",
+   "classification": "Pathogenic",
+   "review_status": "criteria provided, single submitter",
+   "last_evaluated": "2026/01/14 00:00",
+   "variation_set": [
+    "NM_177559.3(CSNK2A1):c.254del (p.Leu85fs)"
+   ]
+  },
+  {
+   "uid": "4819102",
+   "accession": "VCV004819102",
+   "title": "NM_177559.3(CSNK2A1):c.829_847del (p.Ser277fs)",
+   "variant_type": "Deletion",
+   "classification": "Pathogenic",
+   "review_status": "criteria provided, single submitter",
+   "last_evaluated": "2026/02/24 00:00",
+   "variation_set": [
+    "NM_177559.3(CSNK2A1):c.829_847del (p.Ser277fs)"
+   ]
+  },
+  {
+   "uid": "4687818",
+   "accession": "VCV004687818",
+   "title": "NM_177559.3(CSNK2A1):c.646T>C (p.Trp216Arg)",
+   "variant_type": "single nucleotide variant",
+   "classification": "Likely pathogenic",
+   "review_status": "criteria provided, single submitter",
+   "last_evaluated": "2025/10/23 00:00",
+   "variation_set": [
+    "NM_177559.3(CSNK2A1):c.646T>C (p.Trp216Arg)"
+   ]
+  },
+  {
+   "uid": "4531756",
+   "accession": "VCV004531756",
+   "title": "NM_177559.3(CSNK2A1):c.538G>A (p.Glu180Lys)",
+   "variant_type": "single nucleotide variant",
+   "classification": "Pathogenic",
+   "review_status": "criteria provided, single submitter",
+   "last_evaluated": "2025/02/18 00:00",
+   "variation_set": [
+    "NM_177559.3(CSNK2A1):c.538G>A (p.Glu180Lys)"
+   ]
+  },
+  {
+   "uid": "4293660",
+   "accession": "VCV004293660",
+   "title": "NM_177559.3(CSNK2A1):c.101+1G>T",
+   "variant_type": "single nucleotide variant",
+   "classification": "Likely pathogenic",
+   "review_status": "criteria provided, single submitter",
+   "last_evaluated": "2024/08/13 00:00",
+   "variation_set": [
+    "NM_177559.3(CSNK2A1):c.101+1G>T"
+   ]
+  },
+  {
+   "uid": "4293509",
+   "accession": "VCV004293509",
+   "title": "NM_177559.3(CSNK2A1):c.619C>T (p.Gln207Ter)",
+   "variant_type": "single nucleotide variant",
+   "classification": "Likely pathogenic",
+   "review_status": "criteria provided, single submitter",
+   "last_evaluated": "2024/07/15 00:00",
+   "variation_set": [
+    "NM_177559.3(CSNK2A1):c.619C>T (p.Gln207Ter)"
+   ]
+  },
+  {
+   "uid": "4282412",
+   "accession": "VCV004282412",
+   "title": "NM_177559.3(CSNK2A1):c.152G>T (p.Ser51Ile)",
+   "variant_type": "single nucleotide variant",
+   "classification": "Pathogenic",
+   "review_status": "criteria provided, single submitter",
+   "last_evaluated": "2025/04/05 00:00",
+   "variation_set": [
+    "NM_177559.3(CSNK2A1):c.152G>T (p.Ser51Ile)"
+   ]
+  },
+  {
+   "uid": "4235181",
+   "accession": "VCV004235181",
+   "title": "NM_177559.3(CSNK2A1):c.140G>C (p.Arg47Pro)",
+   "variant_type": "single nucleotide variant",
+   "classification": "Likely pathogenic",
+   "review_status": "criteria provided, single submitter",
+   "last_evaluated": "2025/07/21 00:00",
+   "variation_set": [
+    "NM_177559.3(CSNK2A1):c.140G>C (p.Arg47Pro)"
+   ]
+  },
+  {
+   "uid": "4082413",
+   "accession": "VCV004082413",
+   "title": "NM_177559.3(CSNK2A1):c.581C>T (p.Ser194Phe)",
+   "variant_type": "single nucleotide variant",
+   "classification": "Pathogenic",
+   "review_status": "criteria provided, single submitter",
+   "last_evaluated": "2024/02/07 00:00",
+   "variation_set": [
+    "NM_177559.3(CSNK2A1):c.581C>T (p.Ser194Phe)"
+   ]
+  },
+  {
+   "uid": "3900797",
+   "accession": "VCV003900797",
+   "title": "NM_177559.3(CSNK2A1):c.85_86del (p.His29fs)",
+   "variant_type": "Microsatellite",
+   "classification": "Likely pathogenic",
+   "review_status": "criteria provided, single submitter",
+   "last_evaluated": "2024/12/02 00:00",
+   "variation_set": [
+    "NM_177559.3(CSNK2A1):c.85_86del (p.His29fs)"
+   ]
+  },
+  {
+   "uid": "3899537",
+   "accession": "VCV003899537",
+   "title": "NM_177559.3(CSNK2A1):c.589T>G (p.Phe197Val)",
+   "variant_type": "single nucleotide variant",
+   "classification": "Pathogenic",
+   "review_status": "criteria provided, single submitter",
+   "last_evaluated": "2024/11/18 00:00",
+   "variation_set": [
+    "NM_177559.3(CSNK2A1):c.589T>G (p.Phe197Val)"
+   ]
+  },
+  {
+   "uid": "3899397",
+   "accession": "VCV003899397",
+   "title": "NM_177559.3(CSNK2A1):c.474G>C (p.Lys158Asn)",
+   "variant_type": "single nucleotide variant",
+   "classification": "Likely pathogenic",
+   "review_status": "criteria provided, single submitter",
+   "last_evaluated": "2025/05/21 00:00",
+   "variation_set": [
+    "NM_177559.3(CSNK2A1):c.474G>C (p.Lys158Asn)"
+   ]
+  },
+  {
+   "uid": "3897872",
+   "accession": "VCV003897872",
+   "title": "NM_177559.3(CSNK2A1):c.698T>C (p.Phe233Ser)",
+   "variant_type": "single nucleotide variant",
+   "classification": "Likely pathogenic",
+   "review_status": "criteria provided, single submitter",
+   "last_evaluated": "2025/01/01 00:00",
+   "variation_set": [
+    "NM_177559.3(CSNK2A1):c.698T>C (p.Phe233Ser)"
+   ]
+  },
+  {
+   "uid": "3897634",
+   "accession": "VCV003897634",
+   "title": "NM_177559.3(CSNK2A1):c.524A>T (p.Asp175Val)",
+   "variant_type": "single nucleotide variant",
+   "classification": "Likely pathogenic",
+   "review_status": "criteria provided, single submitter",
+   "last_evaluated": "2024/01/04 00:00",
+   "variation_set": [
+    "NM_177559.3(CSNK2A1):c.524A>T (p.Asp175Val)"
+   ]
+  },
+  {
+   "uid": "3777315",
+   "accession": "VCV003777315",
+   "title": "NM_177559.3(CSNK2A1):c.214-1G>A",
+   "variant_type": "single nucleotide variant",
+   "classification": "Pathogenic",
+   "review_status": "criteria provided, single submitter",
+   "last_evaluated": "2024/10/10 00:00",
+   "variation_set": [
+    "NM_177559.3(CSNK2A1):c.214-1G>A"
+   ]
+  },
+  {
+   "uid": "3775627",
+   "accession": "VCV003775627",
+   "title": "NM_177559.3(CSNK2A1):c.868C>T (p.Gln290Ter)",
+   "variant_type": "single nucleotide variant",
+   "classification": "Likely pathogenic",
+   "review_status": "criteria provided, single submitter",
+   "last_evaluated": "2023/06/01 00:00",
+   "variation_set": [
+    "NM_177559.3(CSNK2A1):c.868C>T (p.Gln290Ter)"
+   ]
+  },
+  {
+   "uid": "3774820",
+   "accession": "VCV003774820",
+   "title": "NM_177559.3(CSNK2A1):c.467A>G (p.Asp156Gly)",
+   "variant_type": "single nucleotide variant",
+   "classification": "Pathogenic",
+   "review_status": "criteria provided, single submitter",
+   "last_evaluated": "2024/09/30 00:00",
+   "variation_set": [
+    "NM_177559.3(CSNK2A1):c.467A>G (p.Asp156Gly)"
+   ]
+  },
+  {
+   "uid": "3391837",
+   "accession": "VCV003391837",
+   "title": "GRCh37/hg19 20p13(chr20:61569-1091477)x1",
+   "variant_type": "copy number loss",
+   "classification": "Likely pathogenic",
+   "review_status": "criteria provided, single submitter",
+   "last_evaluated": "2023/11/06 00:00",
+   "variation_set": [
+    "GRCh37/hg19 20p13(chr20:61569-1091477)x1"
+   ]
+  },
+  {
+   "uid": "3391482",
+   "accession": "VCV003391482",
+   "title": "NM_177559.3(CSNK2A1):c.524A>C (p.Asp175Ala)",
+   "variant_type": "single nucleotide variant",
+   "classification": "Pathogenic/Likely pathogenic",
+   "review_status": "criteria provided, multiple submitters, no conflicts",
+   "last_evaluated": "2024/09/03 00:00",
+   "variation_set": [
+    "NM_177559.3(CSNK2A1):c.524A>C (p.Asp175Ala)"
+   ]
+  },
+  {
+   "uid": "3385354",
+   "accession": "VCV003385354",
+   "title": "NM_177559.3(CSNK2A1):c.224dup (p.Lys76fs)",
+   "variant_type": "Duplication",
+   "classification": "Pathogenic",
+   "review_status": "criteria provided, multiple submitters, no conflicts",
+   "last_evaluated": "2026/10/14 00:00",
+   "variation_set": [
+    "NM_177559.3(CSNK2A1):c.224dup (p.Lys76fs)"
+   ]
+  },
+  {
+   "uid": "3375742",
+   "accession": "VCV003375742",
+   "title": "NM_177559.3(CSNK2A1):c.79G>A (p.Glu27Lys)",
+   "variant_type": "single nucleotide variant",
+   "classification": "Pathogenic/Likely pathogenic",
+   "review_status": "criteria provided, multiple submitters, no conflicts",
+   "last_evaluated": "2025/04/08 00:00",
+   "variation_set": [
+    "NM_177559.3(CSNK2A1):c.79G>A (p.Glu27Lys)"
+   ]
+  },
+  {
+   "uid": "3370910",
+   "accession": "VCV003370910",
+   "title": "NM_177559.3(CSNK2A1):c.920_921dup (p.Asp308fs)",
+   "variant_type": "Microsatellite",
+   "classification": "Pathogenic",
+   "review_status": "criteria provided, single submitter",
+   "last_evaluated": "2024/03/12 00:00",
+   "variation_set": [
+    "NM_177559.3(CSNK2A1):c.920_921dup (p.Asp308fs)"
+   ]
+  },
+  {
+   "uid": "3359031",
+   "accession": "VCV003359031",
+   "title": "NM_177559.3(CSNK2A1):c.139C>T (p.Arg47Ter)",
+   "variant_type": "single nucleotide variant",
+   "classification": "Pathogenic/Likely pathogenic",
+   "review_status": "criteria provided, multiple submitters, no conflicts",
+   "last_evaluated": "2024/11/21 00:00",
+   "variation_set": [
+    "NM_177559.3(CSNK2A1):c.139C>T (p.Arg47Ter)"
+   ]
+  },
+  {
+   "uid": "3340574",
+   "accession": "VCV003340574",
+   "title": "NM_177559.3(CSNK2A1):c.151A>C (p.Ser51Arg)",
+   "variant_type": "single nucleotide variant",
+   "classification": "Pathogenic",
+   "review_status": "criteria provided, multiple submitters, no conflicts",
+   "last_evaluated": "2025/11/26 00:00",
+   "variation_set": [
+    "NM_177559.3(CSNK2A1):c.151A>C (p.Ser51Arg)"
+   ]
+  },
+  {
+   "uid": "3255564",
+   "accession": "VCV003255564",
+   "title": "NM_177559.3(CSNK2A1):c.580T>C (p.Ser194Pro)",
+   "variant_type": "single nucleotide variant",
+   "classification": "Likely pathogenic",
+   "review_status": "criteria provided, single submitter",
+   "last_evaluated": "2022/02/01 00:00",
+   "variation_set": [
+    "NM_177559.3(CSNK2A1):c.580T>C (p.Ser194Pro)"
+   ]
+  },
+  {
+   "uid": "3024619",
+   "accession": "VCV003024619",
+   "title": "GRCh37/hg19 20p13-11.21(chr20:68351-23860313)x3",
+   "variant_type": "copy number gain",
+   "classification": "Pathogenic",
+   "review_status": "criteria provided, single submitter",
+   "last_evaluated": "2023/12/01 00:00",
+   "variation_set": [
+    "GRCh37/hg19 20p13-11.21(chr20:68351-23860313)x3"
+   ]
+  },
+  {
+   "uid": "3024618",
+   "accession": "VCV003024618",
+   "title": "GRCh37/hg19 20p13-12.1(chr20:68351-16142323)x3",
+   "variant_type": "copy number gain",
+   "classification": "Pathogenic",
+   "review_status": "criteria provided, single submitter",
+   "last_evaluated": "2024/01/01 00:00",
+   "variation_set": [
+    "GRCh37/hg19 20p13-12.1(chr20:68351-16142323)x3"
+   ]
+  },
+  {
+   "uid": "2684899",
+   "accession": "VCV002684899",
+   "title": "GRCh37/hg19 20p13-12.2(chr20:61569-9542361)x3",
+   "variant_type": "copy number gain",
+   "classification": "Pathogenic",
+   "review_status": "criteria provided, single submitter",
+   "last_evaluated": "2023/01/19 00:00",
+   "variation_set": [
+    "GRCh37/hg19 20p13-12.2(chr20:61569-9542361)x3"
+   ]
+  },
+  {
+   "uid": "2671604",
+   "accession": "VCV002671604",
+   "title": "Single allele",
+   "variant_type": "Deletion",
+   "classification": "Pathogenic",
+   "review_status": "criteria provided, single submitter",
+   "last_evaluated": "2023/05/05 00:00",
+   "variation_set": [
+    "Single allele"
+   ]
+  },
+  {
+   "uid": "2671592",
+   "accession": "VCV002671592",
+   "title": "Single allele",
+   "variant_type": "Deletion",
+   "classification": "Pathogenic",
+   "review_status": "criteria provided, single submitter",
+   "last_evaluated": "2023/03/21 00:00",
+   "variation_set": [
+    "Single allele"
+   ]
+  },
+  {
+   "uid": "2663860",
+   "accession": "VCV002663860",
+   "title": "NM_177559.3(CSNK2A1):c.572G>A (p.Arg191Gln)",
+   "variant_type": "single nucleotide variant",
+   "classification": "Pathogenic",
+   "review_status": "criteria provided, multiple submitters, no conflicts",
+   "last_evaluated": "2024/09/13 00:00",
+   "variation_set": [
+    "NM_177559.3(CSNK2A1):c.572G>A (p.Arg191Gln)"
+   ]
+  },
+  {
+   "uid": "2582998",
+   "accession": "VCV002582998",
+   "title": "GRCh37/hg19 20p13(chr20:478365-480578)x1",
+   "variant_type": "copy number loss",
+   "classification": "Likely pathogenic",
+   "review_status": "criteria provided, single submitter",
+   "last_evaluated": "2023/09/01 00:00",
+   "variation_set": [
+    "GRCh37/hg19 20p13(chr20:478365-480578)x1"
+   ]
+  },
+  {
+   "uid": "2579201",
+   "accession": "VCV002579201",
+   "title": "GRCh38/hg38 20p13-11.21(chr20:87153-23635465)x3",
+   "variant_type": "copy number gain",
+   "classification": "Pathogenic",
+   "review_status": "criteria provided, single submitter",
+   "last_evaluated": "2023/08/24 00:00",
+   "variation_set": [
+    "GRCh38/hg38 20p13-11.21(chr20:87153-23635465)x3"
+   ]
+  },
+  {
+   "uid": "2574999",
+   "accession": "VCV002574999",
+   "title": "NM_177559.3(CSNK2A1):c.1025dup (p.Ser343fs)",
+   "variant_type": "Duplication",
+   "classification": "Likely pathogenic",
+   "review_status": "criteria provided, single submitter",
+   "last_evaluated": "2026/10/15 00:00",
+   "variation_set": [
+    "NM_177559.3(CSNK2A1):c.1025dup (p.Ser343fs)"
+   ]
+  },
+  {
+   "uid": "2506470",
+   "accession": "VCV002506470",
+   "title": "NM_177559.3(CSNK2A1):c.152G>A (p.Ser51Asn)",
+   "variant_type": "single nucleotide variant",
+   "classification": "Pathogenic/Likely pathogenic",
+   "review_status": "criteria provided, multiple submitters, no conflicts",
+   "last_evaluated": "2024/07/19 00:00",
+   "variation_set": [
+    "NM_177559.3(CSNK2A1):c.152G>A (p.Ser51Asn)"
+   ]
+  },
+  {
+   "uid": "2504560",
+   "accession": "VCV002504560",
+   "title": "NM_177559.3(CSNK2A1):c.523G>A (p.Asp175Asn)",
+   "variant_type": "single nucleotide variant",
+   "classification": "Pathogenic",
+   "review_status": "criteria provided, single submitter",
+   "last_evaluated": "2023/05/30 00:00",
+   "variation_set": [
+    "NM_177559.3(CSNK2A1):c.523G>A (p.Asp175Asn)"
+   ]
+  },
+  {
+   "uid": "2503390",
+   "accession": "VCV002503390",
+   "title": "NM_177559.3(CSNK2A1):c.213+1G>T",
+   "variant_type": "single nucleotide variant",
+   "classification": "Pathogenic",
+   "review_status": "criteria provided, single submitter",
+   "last_evaluated": "2022/11/26 00:00",
+   "variation_set": [
+    "NM_177559.3(CSNK2A1):c.213+1G>T"
+   ]
+  },
+  {
+   "uid": "2498874",
+   "accession": "VCV002498874",
+   "title": "NM_177559.3(CSNK2A1):c.52_55del (p.His18fs)",
+   "variant_type": "Microsatellite",
+   "classification": "Likely pathogenic",
+   "review_status": "criteria provided, single submitter",
+   "last_evaluated": "2023/03/01 00:00",
+   "variation_set": [
+    "NM_177559.3(CSNK2A1):c.52_55del (p.His18fs)"
+   ]
+  },
+  {
+   "uid": "2443592",
+   "accession": "VCV002443592",
+   "title": "NM_177559.3(CSNK2A1):c.242A>C (p.Glu81Ala)",
+   "variant_type": "single nucleotide variant",
+   "classification": "Likely pathogenic",
+   "review_status": "criteria provided, single submitter",
+   "last_evaluated": "2023/03/09 00:00",
+   "variation_set": [
+    "NM_177559.3(CSNK2A1):c.242A>C (p.Glu81Ala)"
+   ]
+  },
+  {
+   "uid": "2442654",
+   "accession": "VCV002442654",
+   "title": "NM_177559.3(CSNK2A1):c.102-2A>G",
+   "variant_type": "single nucleotide variant",
+   "classification": "Pathogenic",
+   "review_status": "criteria provided, single submitter",
+   "last_evaluated": "2023/04/24 00:00",
+   "variation_set": [
+    "NM_177559.3(CSNK2A1):c.102-2A>G"
+   ]
+  },
+  {
+   "uid": "1992354",
+   "accession": "VCV001992354",
+   "title": "NM_177559.3(CSNK2A1):c.704G>T (p.Gly235Val)",
+   "variant_type": "single nucleotide variant",
+   "classification": "Likely pathogenic",
+   "review_status": "criteria provided, single submitter",
+   "last_evaluated": "2022/04/05 00:00",
+   "variation_set": [
+    "NM_177559.3(CSNK2A1):c.704G>T (p.Gly235Val)"
+   ]
+  },
+  {
+   "uid": "1992315",
+   "accession": "VCV001992315",
+   "title": "NM_177559.3(CSNK2A1):c.151_152delinsCC (p.Ser51Pro)",
+   "variant_type": "Indel",
+   "classification": "Likely pathogenic",
+   "review_status": "criteria provided, single submitter",
+   "last_evaluated": "2022/11/15 00:00",
+   "variation_set": [
+    "NM_177559.3(CSNK2A1):c.151_152delinsCC (p.Ser51Pro)"
+   ]
+  },
+  {
+   "uid": "1801973",
+   "accession": "VCV001801973",
+   "title": "NM_177559.3(CSNK2A1):c.61C>T (p.Arg21Ter)",
+   "variant_type": "single nucleotide variant",
+   "classification": "Pathogenic",
+   "review_status": "criteria provided, single submitter",
+   "last_evaluated": "2022/12/02 00:00",
+   "variation_set": [
+    "NM_177559.3(CSNK2A1):c.61C>T (p.Arg21Ter)"
+   ]
+  },
+  {
+   "uid": "1709571",
+   "accession": "VCV001709571",
+   "title": "NM_177559.3(CSNK2A1):c.127C>T (p.Arg43Ter)",
+   "variant_type": "single nucleotide variant",
+   "classification": "Pathogenic",
+   "review_status": "criteria provided, single submitter",
+   "last_evaluated": "2022/07/11 00:00",
+   "variation_set": [
+    "NM_177559.3(CSNK2A1):c.127C>T (p.Arg43Ter)"
+   ]
+  },
+  {
+   "uid": "1705027",
+   "accession": "VCV001705027",
+   "title": "GRCh38/hg38 20p13(chr20:453176-822262)x1",
+   "variant_type": "copy number loss",
+   "classification": "Pathogenic",
+   "review_status": "criteria provided, single submitter",
+   "last_evaluated": "2025/02/28 00:00",
+   "variation_set": [
+    "GRCh38/hg38 20p13(chr20:453176-822262)x1"
+   ]
+  },
+  {
+   "uid": "1700219",
+   "accession": "VCV001700219",
+   "title": "NM_177559.3(CSNK2A1):c.584G>C (p.Arg195Pro)",
+   "variant_type": "single nucleotide variant",
+   "classification": "Likely pathogenic",
+   "review_status": "criteria provided, single submitter",
+   "last_evaluated": "1/01/01 00:00",
+   "variation_set": [
+    "NM_177559.3(CSNK2A1):c.584G>C (p.Arg195Pro)"
+   ]
+  },
+  {
+   "uid": "1690320",
+   "accession": "VCV001690320",
+   "title": "NM_177559.3(CSNK2A1):c.832C>T (p.Arg278Ter)",
+   "variant_type": "single nucleotide variant",
+   "classification": "Pathogenic",
+   "review_status": "criteria provided, single submitter",
+   "last_evaluated": "2023/06/15 00:00",
+   "variation_set": [
+    "NM_177559.3(CSNK2A1):c.832C>T (p.Arg278Ter)"
+   ]
+  },
+  {
+   "uid": "1687213",
+   "accession": "VCV001687213",
+   "title": "NM_177559.3(CSNK2A1):c.143G>A (p.Gly48Asp)",
+   "variant_type": "single nucleotide variant",
+   "classification": "Likely pathogenic",
+   "review_status": "criteria provided, single submitter",
+   "last_evaluated": "2022/05/22 00:00",
+   "variation_set": [
+    "NM_177559.3(CSNK2A1):c.143G>A (p.Gly48Asp)"
+   ]
+  },
+  {
+   "uid": "1685288",
+   "accession": "VCV001685288",
+   "title": "NM_177559.3(CSNK2A1):c.530G>A (p.Gly177Asp)",
+   "variant_type": "single nucleotide variant",
+   "classification": "Pathogenic/Likely pathogenic",
+   "review_status": "criteria provided, multiple submitters, no conflicts",
+   "last_evaluated": "2026/08/21 00:00",
+   "variation_set": [
+    "NM_177559.3(CSNK2A1):c.530G>A (p.Gly177Asp)"
+   ]
+  },
+  {
+   "uid": "1675245",
+   "accession": "VCV001675245",
+   "title": "NM_177559.3(CSNK2A1):c.142G>A (p.Gly48Ser)",
+   "variant_type": "single nucleotide variant",
+   "classification": "Pathogenic/Likely pathogenic",
+   "review_status": "criteria provided, multiple submitters, no conflicts",
+   "last_evaluated": "2023/10/30 00:00",
+   "variation_set": [
+    "NM_177559.3(CSNK2A1):c.142G>A (p.Gly48Ser)"
+   ]
+  },
+  {
+   "uid": "1526676",
+   "accession": "VCV001526676",
+   "title": "GRCh37/hg19 20p13(chr20:61568-1823540)x1",
+   "variant_type": "copy number loss",
+   "classification": "Pathogenic",
+   "review_status": "criteria provided, single submitter",
+   "last_evaluated": "2022/03/01 00:00",
+   "variation_set": [
+    "GRCh37/hg19 20p13(chr20:61568-1823540)x1"
+   ]
+  },
+  {
+   "uid": "1526675",
+   "accession": "VCV001526675",
+   "title": "GRCh37/hg19 20p13(chr20:61568-806878)x1",
+   "variant_type": "copy number loss",
+   "classification": "Likely pathogenic",
+   "review_status": "criteria provided, single submitter",
+   "last_evaluated": "2022/03/01 00:00",
+   "variation_set": [
+    "GRCh37/hg19 20p13(chr20:61568-806878)x1"
+   ]
+  },
+  {
+   "uid": "1373812",
+   "accession": "VCV001373812",
+   "title": "NC_000020.10:g.(?_389402)_(746418_?)del",
+   "variant_type": "Deletion",
+   "classification": "Pathogenic",
+   "review_status": "criteria provided, single submitter",
+   "last_evaluated": "2022/01/05 00:00",
+   "variation_set": [
+    "NC_000020.10:g.(?_389402)_(746418_?)del"
+   ]
+  },
+  {
+   "uid": "1334752",
+   "accession": "VCV001334752",
+   "title": "NM_177559.3(CSNK2A1):c.916C>T (p.Arg306Ter)",
+   "variant_type": "single nucleotide variant",
+   "classification": "Pathogenic/Likely pathogenic",
+   "review_status": "criteria provided, multiple submitters, no conflicts",
+   "last_evaluated": "2025/12/03 00:00",
+   "variation_set": [
+    "NM_177559.3(CSNK2A1):c.916C>T (p.Arg306Ter)"
+   ]
+  },
+  {
+   "uid": "1329650",
+   "accession": "VCV001329650",
+   "title": "NM_177559.3(CSNK2A1):c.838C>T (p.Arg280Ter)",
+   "variant_type": "single nucleotide variant",
+   "classification": "Pathogenic",
+   "review_status": "criteria provided, multiple submitters, no conflicts",
+   "last_evaluated": "2025/08/29 00:00",
+   "variation_set": [
+    "NM_177559.3(CSNK2A1):c.838C>T (p.Arg280Ter)"
+   ]
+  },
+  {
+   "uid": "1328596",
+   "accession": "VCV001328596",
+   "title": "NM_177559.3(CSNK2A1):c.935G>A (p.Arg312Gln)",
+   "variant_type": "single nucleotide variant",
+   "classification": "Pathogenic/Likely pathogenic",
+   "review_status": "criteria provided, multiple submitters, no conflicts",
+   "last_evaluated": "2024/05/28 00:00",
+   "variation_set": [
+    "NM_177559.3(CSNK2A1):c.935G>A (p.Arg312Gln)"
+   ]
+  },
+  {
+   "uid": "1327181",
+   "accession": "VCV001327181",
+   "title": "NM_177559.3(CSNK2A1):c.400C>T (p.Arg134Ter)",
+   "variant_type": "single nucleotide variant",
+   "classification": "Pathogenic/Likely pathogenic",
+   "review_status": "criteria provided, multiple submitters, no conflicts",
+   "last_evaluated": "2026/01/09 00:00",
+   "variation_set": [
+    "NM_177559.3(CSNK2A1):c.400C>T (p.Arg134Ter)"
+   ]
+  },
+  {
+   "uid": "1320139",
+   "accession": "VCV001320139",
+   "title": "NM_177559.3(CSNK2A1):c.117C>A (p.Tyr39Ter)",
+   "variant_type": "single nucleotide variant",
+   "classification": "Likely pathogenic",
+   "review_status": "criteria provided, single submitter",
+   "last_evaluated": "2021/10/02 00:00",
+   "variation_set": [
+    "NM_177559.3(CSNK2A1):c.117C>A (p.Tyr39Ter)"
+   ]
+  },
+  {
+   "uid": "1297057",
+   "accession": "VCV001297057",
+   "title": "NM_177559.3(CSNK2A1):c.319C>T (p.Arg107Ter)",
+   "variant_type": "single nucleotide variant",
+   "classification": "Likely pathogenic",
+   "review_status": "criteria provided, multiple submitters, no conflicts",
+   "last_evaluated": "2023/03/09 00:00",
+   "variation_set": [
+    "NM_177559.3(CSNK2A1):c.319C>T (p.Arg107Ter)"
+   ]
+  },
+  {
+   "uid": "1186816",
+   "accession": "VCV001186816",
+   "title": "NM_177559.3(CSNK2A1):c.921T>G (p.Tyr307Ter)",
+   "variant_type": "single nucleotide variant",
+   "classification": "Likely pathogenic",
+   "review_status": "criteria provided, single submitter",
+   "last_evaluated": "2020/01/20 00:00",
+   "variation_set": [
+    "NM_177559.3(CSNK2A1):c.921T>G (p.Tyr307Ter)"
+   ]
+  },
+  {
+   "uid": "1172788",
+   "accession": "VCV001172788",
+   "title": "NM_177559.3(CSNK2A1):c.473A>G (p.Lys158Arg)",
+   "variant_type": "single nucleotide variant",
+   "classification": "Pathogenic/Likely pathogenic",
+   "review_status": "criteria provided, multiple submitters, no conflicts",
+   "last_evaluated": "2025/11/06 00:00",
+   "variation_set": [
+    "NM_177559.3(CSNK2A1):c.473A>G (p.Lys158Arg)"
+   ]
+  },
+  {
+   "uid": "1047898",
+   "accession": "VCV001047898",
+   "title": "GRCh37/hg19 20p13(chr20:67778-974841)",
+   "variant_type": "copy number loss",
+   "classification": "Pathogenic",
+   "review_status": "criteria provided, single submitter",
+   "last_evaluated": "2021/03/15 00:00",
+   "variation_set": [
+    "GRCh37/hg19 20p13(chr20:67778-974841)"
+   ]
+  },
+  {
+   "uid": "1033457",
+   "accession": "VCV001033457",
+   "title": "NM_177559.3(CSNK2A1):c.481A>G (p.Asn161Asp)",
+   "variant_type": "single nucleotide variant",
+   "classification": "Likely pathogenic",
+   "review_status": "criteria provided, single submitter",
+   "last_evaluated": "2018/12/19 00:00",
+   "variation_set": [
+    "NM_177559.3(CSNK2A1):c.481A>G (p.Asn161Asp)"
+   ]
+  },
+  {
+   "uid": "1033456",
+   "accession": "VCV001033456",
+   "title": "NM_177559.3(CSNK2A1):c.376del (p.Gln126fs)",
+   "variant_type": "Deletion",
+   "classification": "Pathogenic",
+   "review_status": "criteria provided, single submitter",
+   "last_evaluated": "2018/08/15 00:00",
+   "variation_set": [
+    "NM_177559.3(CSNK2A1):c.376del (p.Gln126fs)"
+   ]
+  },
+  {
+   "uid": "1012469",
+   "accession": "VCV001012469",
+   "title": "NM_177559.3(CSNK2A1):c.71G>A (p.Trp24Ter)",
+   "variant_type": "single nucleotide variant",
+   "classification": "Likely pathogenic",
+   "review_status": "criteria provided, single submitter",
+   "last_evaluated": "2020/11/01 00:00",
+   "variation_set": [
+    "NM_177559.3(CSNK2A1):c.71G>A (p.Trp24Ter)"
+   ]
+  },
+  {
+   "uid": "1012468",
+   "accession": "VCV001012468",
+   "title": "NM_177559.3(CSNK2A1):c.723+1G>C",
+   "variant_type": "single nucleotide variant",
+   "classification": "Likely pathogenic",
+   "review_status": "criteria provided, single submitter",
+   "last_evaluated": "2020/07/01 00:00",
+   "variation_set": [
+    "NM_177559.3(CSNK2A1):c.723+1G>C"
+   ]
+  },
+  {
+   "uid": "989368",
+   "accession": "VCV000989368",
+   "title": "NM_177559.3(CSNK2A1):c.997C>T (p.Arg333Ter)",
+   "variant_type": "single nucleotide variant",
+   "classification": "Pathogenic/Likely pathogenic",
+   "review_status": "criteria provided, multiple submitters, no conflicts",
+   "last_evaluated": "2025/07/17 00:00",
+   "variation_set": [
+    "NM_177559.3(CSNK2A1):c.997C>T (p.Arg333Ter)"
+   ]
+  },
+  {
+   "uid": "985219",
+   "accession": "VCV000985219",
+   "title": "NM_177559.3(CSNK2A1):c.383T>A (p.Leu128Ter)",
+   "variant_type": "single nucleotide variant",
+   "classification": "Pathogenic",
+   "review_status": "criteria provided, single submitter",
+   "last_evaluated": "2023/07/27 00:00",
+   "variation_set": [
+    "NM_177559.3(CSNK2A1):c.383T>A (p.Leu128Ter)"
+   ]
+  },
+  {
+   "uid": "984881",
+   "accession": "VCV000984881",
+   "title": "NM_177559.3(CSNK2A1):c.934C>T (p.Arg312Trp)",
+   "variant_type": "single nucleotide variant",
+   "classification": "Pathogenic/Likely pathogenic",
+   "review_status": "criteria provided, multiple submitters, no conflicts",
+   "last_evaluated": "2024/02/15 00:00",
+   "variation_set": [
+    "NM_177559.3(CSNK2A1):c.934C>T (p.Arg312Trp)"
+   ]
+  },
+  {
+   "uid": "984880",
+   "accession": "VCV000984880",
+   "title": "NM_177559.3(CSNK2A1):c.466G>T (p.Asp156Tyr)",
+   "variant_type": "single nucleotide variant",
+   "classification": "Pathogenic",
+   "review_status": "criteria provided, single submitter",
+   "last_evaluated": "2025/01/03 00:00",
+   "variation_set": [
+    "NM_177559.3(CSNK2A1):c.466G>T (p.Asp156Tyr)"
+   ]
+  },
+  {
+   "uid": "984755",
+   "accession": "VCV000984755",
+   "title": "GRCh37/hg19 20p13(chr20:378136-547319)x1",
+   "variant_type": "copy number loss",
+   "classification": "Likely pathogenic",
+   "review_status": "no assertion criteria provided",
+   "last_evaluated": "2018/08/27 00:00",
+   "variation_set": [
+    "GRCh37/hg19 20p13(chr20:378136-547319)x1"
+   ]
+  },
+  {
+   "uid": "981359",
+   "accession": "VCV000981359",
+   "title": "NC_000020.11:g.(?_508451)_(508551_?)del",
+   "variant_type": "Deletion",
+   "classification": "Likely pathogenic",
+   "review_status": "criteria provided, single submitter",
+   "last_evaluated": "2020/09/10 00:00",
+   "variation_set": [
+    "NC_000020.11:g.(?_508451)_(508551_?)del"
+   ]
+  },
+  {
+   "uid": "979574",
+   "accession": "VCV000979574",
+   "title": "GRCh37/hg19 20p13(chr20:61568-677437)x1",
+   "variant_type": "copy number loss",
+   "classification": "Likely pathogenic",
+   "review_status": "no assertion criteria provided",
+   "last_evaluated": "2020/01/27 00:00",
+   "variation_set": [
+    "GRCh37/hg19 20p13(chr20:61568-677437)x1"
+   ]
+  },
+  {
+   "uid": "976763",
+   "accession": "VCV000976763",
+   "title": "NM_177559.3(CSNK2A1):c.154G>A (p.Glu52Lys)",
+   "variant_type": "single nucleotide variant",
+   "classification": "Likely pathogenic",
+   "review_status": "criteria provided, single submitter",
+   "last_evaluated": "2020/03/02 00:00",
+   "variation_set": [
+    "NM_177559.3(CSNK2A1):c.154G>A (p.Glu52Lys)"
+   ]
+  },
+  {
+   "uid": "975528",
+   "accession": "VCV000975528",
+   "title": "NM_177559.3(CSNK2A1):c.479A>G (p.His160Arg)",
+   "variant_type": "single nucleotide variant",
+   "classification": "Pathogenic/Likely pathogenic",
+   "review_status": "criteria provided, multiple submitters, no conflicts",
+   "last_evaluated": "2024/12/11 00:00",
+   "variation_set": [
+    "NM_177559.3(CSNK2A1):c.479A>G (p.His160Arg)"
+   ]
+  },
+  {
+   "uid": "973856",
+   "accession": "VCV000973856",
+   "title": "NM_177559.3(CSNK2A1):c.367-1G>A",
+   "variant_type": "single nucleotide variant",
+   "classification": "Likely pathogenic",
+   "review_status": "criteria provided, single submitter",
+   "last_evaluated": "2020/03/06 00:00",
+   "variation_set": [
+    "NM_177559.3(CSNK2A1):c.367-1G>A"
+   ]
+  },
+  {
+   "uid": "929370",
+   "accession": "VCV000929370",
+   "title": "GRCh37/hg19 20p13(chr20:63244-813880)x1",
+   "variant_type": "copy number loss",
+   "classification": "Pathogenic",
+   "review_status": "criteria provided, single submitter",
+   "last_evaluated": "2019/10/14 00:00",
+   "variation_set": [
+    "GRCh37/hg19 20p13(chr20:63244-813880)x1"
+   ]
+  },
+  {
+   "uid": "871368",
+   "accession": "VCV000871368",
+   "title": "NM_177559.3(CSNK2A1):c.327dup (p.Ala110fs)",
+   "variant_type": "Duplication",
+   "classification": "Likely pathogenic",
+   "review_status": "criteria provided, single submitter",
+   "last_evaluated": "2020/01/01 00:00",
+   "variation_set": [
+    "NM_177559.3(CSNK2A1):c.327dup (p.Ala110fs)"
+   ]
+  },
+  {
+   "uid": "817389",
+   "accession": "VCV000817389",
+   "title": "NM_177559.3(CSNK2A1):c.96del (p.Glu32fs)",
+   "variant_type": "Deletion",
+   "classification": "Pathogenic",
+   "review_status": "criteria provided, single submitter",
+   "last_evaluated": "2025/06/16 00:00",
+   "variation_set": [
+    "NM_177559.3(CSNK2A1):c.96del (p.Glu32fs)"
+   ]
+  },
+  {
+   "uid": "816102",
+   "accession": "VCV000816102",
+   "title": "GRCh37/hg19 20p13-11.1(chr20:61568-26305479)x3",
+   "variant_type": "copy number gain",
+   "classification": "Pathogenic",
+   "review_status": "no assertion criteria provided",
+   "last_evaluated": "2019/02/05 00:00",
+   "variation_set": [
+    "GRCh37/hg19 20p13-11.1(chr20:61568-26305479)x3"
+   ]
+  },
+  {
+   "uid": "816101",
+   "accession": "VCV000816101",
+   "title": "GRCh37/hg19 20p13(chr20:61568-1305971)x1",
+   "variant_type": "copy number loss",
+   "classification": "Pathogenic",
+   "review_status": "no assertion criteria provided",
+   "last_evaluated": "2019/04/11 00:00",
+   "variation_set": [
+    "GRCh37/hg19 20p13(chr20:61568-1305971)x1"
+   ]
+  },
+  {
+   "uid": "816099",
+   "accession": "VCV000816099",
+   "title": "GRCh37/hg19 20p13(chr20:61568-2269777)x1",
+   "variant_type": "copy number loss",
+   "classification": "Pathogenic",
+   "review_status": "criteria provided, single submitter",
+   "last_evaluated": "2025/06/11 00:00",
+   "variation_set": [
+    "GRCh37/hg19 20p13(chr20:61568-2269777)x1"
+   ]
+  },
+  {
+   "uid": "619015",
+   "accession": "VCV000619015",
+   "title": "NM_177559.3(CSNK2A1):c.1A>G (p.Met1Val)",
+   "variant_type": "single nucleotide variant",
+   "classification": "Pathogenic",
+   "review_status": "criteria provided, single submitter",
+   "last_evaluated": "2023/10/12 00:00",
+   "variation_set": [
+    "NM_177559.3(CSNK2A1):c.1A>G (p.Met1Val)"
+   ]
+  },
+  {
+   "uid": "619014",
+   "accession": "VCV000619014",
+   "title": "NM_177559.3(CSNK2A1):c.466G>C (p.Asp156His)",
+   "variant_type": "single nucleotide variant",
+   "classification": "Pathogenic",
+   "review_status": "criteria provided, single submitter",
+   "last_evaluated": "1/01/01 00:00",
+   "variation_set": [
+    "NM_177559.3(CSNK2A1):c.466G>C (p.Asp156His)"
+   ]
+  },
+  {
+   "uid": "564643",
+   "accession": "VCV000564643",
+   "title": "GRCh37/hg19 20p13(chr20:61568-2010334)x1",
+   "variant_type": "copy number loss",
+   "classification": "Likely pathogenic",
+   "review_status": "no assertion criteria provided",
+   "last_evaluated": "2017/10/30 00:00",
+   "variation_set": [
+    "GRCh37/hg19 20p13(chr20:61568-2010334)x1"
+   ]
+  },
+  {
+   "uid": "559896",
+   "accession": "VCV000559896",
+   "title": "NM_177559.3(CSNK2A1):c.153T>A (p.Ser51Arg)",
+   "variant_type": "single nucleotide variant",
+   "classification": "Likely pathogenic",
+   "review_status": "criteria provided, single submitter",
+   "last_evaluated": "2017/11/03 00:00",
+   "variation_set": [
+    "NM_177559.3(CSNK2A1):c.153T>A (p.Ser51Arg)"
+   ]
+  },
+  {
+   "uid": "545062",
+   "accession": "VCV000545062",
+   "title": "NM_177559.3(CSNK2A1):c.526T>C (p.Trp176Arg)",
+   "variant_type": "single nucleotide variant",
+   "classification": "Pathogenic",
+   "review_status": "no assertion criteria provided",
+   "last_evaluated": "2017/03/16 00:00",
+   "variation_set": [
+    "NM_177559.3(CSNK2A1):c.526T>C (p.Trp176Arg)"
+   ]
+  },
+  {
+   "uid": "522077",
+   "accession": "VCV000522077",
+   "title": "NM_177559.3(CSNK2A1):c.529G>A (p.Gly177Ser)",
+   "variant_type": "single nucleotide variant",
+   "classification": "Pathogenic/Likely pathogenic",
+   "review_status": "criteria provided, multiple submitters, no conflicts",
+   "last_evaluated": "2023/09/14 00:00",
+   "variation_set": [
+    "NM_177559.3(CSNK2A1):c.529G>A (p.Gly177Ser)"
+   ]
+  },
+  {
+   "uid": "521073",
+   "accession": "VCV000521073",
+   "title": "NM_177559.3(CSNK2A1):c.783C>A (p.Tyr261Ter)",
+   "variant_type": "single nucleotide variant",
+   "classification": "Pathogenic",
+   "review_status": "criteria provided, single submitter",
+   "last_evaluated": "2023/07/25 00:00",
+   "variation_set": [
+    "NM_177559.3(CSNK2A1):c.783C>A (p.Tyr261Ter)"
+   ]
+  },
+  {
+   "uid": "443774",
+   "accession": "VCV000443774",
+   "title": "GRCh37/hg19 20p13-12.2(chr20:61568-10486106)x3",
+   "variant_type": "copy number gain",
+   "classification": "Likely pathogenic",
+   "review_status": "no assertion criteria provided",
+   "last_evaluated": "2015/05/18 00:00",
+   "variation_set": [
+    "GRCh37/hg19 20p13-12.2(chr20:61568-10486106)x3"
+   ]
+  },
+  {
+   "uid": "443340",
+   "accession": "VCV000443340",
+   "title": "GRCh37/hg19 20p13-q13.33(chr20:61569-62915555)x3",
+   "variant_type": "copy number gain",
+   "classification": "Pathogenic",
+   "review_status": "no assertion criteria provided",
+   "last_evaluated": "2014/12/02 00:00",
+   "variation_set": [
+    "GRCh37/hg19 20p13-q13.33(chr20:61569-62915555)x3"
+   ]
+  },
+  {
+   "uid": "443339",
+   "accession": "VCV000443339",
+   "title": "GRCh37/hg19 20p13-q13.33(chr20:61569-62915555)",
+   "variant_type": "copy number gain",
+   "classification": "Pathogenic",
+   "review_status": "no assertion criteria provided",
+   "last_evaluated": "2015/07/14 00:00",
+   "variation_set": [
+    "GRCh37/hg19 20p13-q13.33(chr20:61569-62915555)"
+   ]
+  },
+  {
+   "uid": "441596",
+   "accession": "VCV000441596",
+   "title": "GRCh37/hg19 20p13(chr20:61568-1651420)x1",
+   "variant_type": "copy number loss",
+   "classification": "Likely pathogenic",
+   "review_status": "no assertion criteria provided",
+   "last_evaluated": "2014/07/07 00:00",
+   "variation_set": [
+    "GRCh37/hg19 20p13(chr20:61568-1651420)x1"
+   ]
+  },
+  {
+   "uid": "432689",
+   "accession": "VCV000432689",
+   "title": "NM_177559.3(CSNK2A1):c.149A>G (p.Tyr50Cys)",
+   "variant_type": "single nucleotide variant",
+   "classification": "Pathogenic/Likely pathogenic",
+   "review_status": "criteria provided, multiple submitters, no conflicts",
+   "last_evaluated": "2025/07/28 00:00",
+   "variation_set": [
+    "NM_177559.3(CSNK2A1):c.149A>G (p.Tyr50Cys)"
+   ]
+  },
+  {
+   "uid": "424642",
+   "accession": "VCV000424642",
+   "title": "GRCh37/hg19 20p13-q11.21(chr20:80198-26208081)x3",
+   "variant_type": "copy number gain",
+   "classification": "Pathogenic",
+   "review_status": "criteria provided, single submitter",
+   "last_evaluated": "2017/01/04 00:00",
+   "variation_set": [
+    "GRCh37/hg19 20p13-q11.21(chr20:80198-26208081)x3"
+   ]
+  },
+  {
+   "uid": "421395",
+   "accession": "VCV000421395",
+   "title": "NM_177559.3(CSNK2A1):c.468T>A (p.Asp156Glu)",
+   "variant_type": "single nucleotide variant",
+   "classification": "Pathogenic",
+   "review_status": "criteria provided, multiple submitters, no conflicts",
+   "last_evaluated": "2025/05/27 00:00",
+   "variation_set": [
+    "NM_177559.3(CSNK2A1):c.468T>A (p.Asp156Glu)"
+   ]
+  },
+  {
+   "uid": "393750",
+   "accession": "VCV000393750",
+   "title": "GRCh37/hg19 20p13(chr20:121521-2073612)x1",
+   "variant_type": "copy number loss",
+   "classification": "Pathogenic",
+   "review_status": "no assertion criteria provided",
+   "last_evaluated": "1/01/01 00:00",
+   "variation_set": [
+    "GRCh37/hg19 20p13(chr20:121521-2073612)x1"
+   ]
+  },
+  {
+   "uid": "392940",
+   "accession": "VCV000392940",
+   "title": "NM_177559.3(CSNK2A1):c.426+1G>T",
+   "variant_type": "single nucleotide variant",
+   "classification": "Pathogenic",
+   "review_status": "criteria provided, single submitter",
+   "last_evaluated": "2020/01/21 00:00",
+   "variation_set": [
+    "NM_177559.3(CSNK2A1):c.426+1G>T"
+   ]
+  },
+  {
+   "uid": "280816",
+   "accession": "VCV000280816",
+   "title": "NM_177559.3(CSNK2A1):c.139C>G (p.Arg47Gly)",
+   "variant_type": "single nucleotide variant",
+   "classification": "Pathogenic",
+   "review_status": "criteria provided, single submitter",
+   "last_evaluated": "2016/09/06 00:00",
+   "variation_set": [
+    "NM_177559.3(CSNK2A1):c.139C>G (p.Arg47Gly)"
+   ]
+  },
+  {
+   "uid": "253647",
+   "accession": "VCV000253647",
+   "title": "GRCh37/hg19 20p13-11.1(chr20:80198-26075841)x3",
+   "variant_type": "copy number gain",
+   "classification": "Pathogenic",
+   "review_status": "criteria provided, single submitter",
+   "last_evaluated": "2016/01/20 00:00",
+   "variation_set": [
+    "GRCh37/hg19 20p13-11.1(chr20:80198-26075841)x3"
+   ]
+  },
+  {
+   "uid": "253566",
+   "accession": "VCV000253566",
+   "title": "GRCh37/hg19 20p13-12.3(chr20:121521-5564937)x3",
+   "variant_type": "copy number gain",
+   "classification": "Pathogenic",
+   "review_status": "criteria provided, single submitter",
+   "last_evaluated": "2016/01/20 00:00",
+   "variation_set": [
+    "GRCh37/hg19 20p13-12.3(chr20:121521-5564937)x3"
+   ]
+  },
+  {
+   "uid": "224800",
+   "accession": "VCV000224800",
+   "title": "NM_177559.3(CSNK2A1):c.149A>C (p.Tyr50Ser)",
+   "variant_type": "single nucleotide variant",
+   "classification": "Pathogenic",
+   "review_status": "no assertion criteria provided",
+   "last_evaluated": "2018/05/04 00:00",
+   "variation_set": [
+    "NM_177559.3(CSNK2A1):c.149A>C (p.Tyr50Ser)"
+   ]
+  },
+  {
+   "uid": "224799",
+   "accession": "VCV000224799",
+   "title": "NM_177559.3(CSNK2A1):c.524A>G (p.Asp175Gly)",
+   "variant_type": "single nucleotide variant",
+   "classification": "Pathogenic",
+   "review_status": "no assertion criteria provided",
+   "last_evaluated": "2016/08/05 00:00",
+   "variation_set": [
+    "NM_177559.3(CSNK2A1):c.524A>G (p.Asp175Gly)"
+   ]
+  },
+  {
+   "uid": "224797",
+   "accession": "VCV000224797",
+   "title": "NM_177559.3(CSNK2A1):c.824+2T>C",
+   "variant_type": "single nucleotide variant",
+   "classification": "Pathogenic",
+   "review_status": "no assertion criteria provided",
+   "last_evaluated": "2016/08/05 00:00",
+   "variation_set": [
+    "NM_177559.3(CSNK2A1):c.824+2T>C"
+   ]
+  },
+  {
+   "uid": "224796",
+   "accession": "VCV000224796",
+   "title": "NM_177559.3(CSNK2A1):c.140G>A (p.Arg47Gln)",
+   "variant_type": "single nucleotide variant",
+   "classification": "Pathogenic/Likely pathogenic",
+   "review_status": "criteria provided, multiple submitters, no conflicts",
+   "last_evaluated": "2026/01/14 00:00",
+   "variation_set": [
+    "NM_177559.3(CSNK2A1):c.140G>A (p.Arg47Gln)"
+   ]
+  },
+  {
+   "uid": "224790",
+   "accession": "VCV000224790",
+   "title": "NM_177559.3(CSNK2A1):c.593A>G (p.Lys198Arg)",
+   "variant_type": "single nucleotide variant",
+   "classification": "Pathogenic/Likely pathogenic",
+   "review_status": "criteria provided, multiple submitters, no conflicts",
+   "last_evaluated": "2026/01/01 00:00",
+   "variation_set": [
+    "NM_177559.3(CSNK2A1):c.593A>G (p.Lys198Arg)"
+   ]
+  },
+  {
+   "uid": "202236",
+   "accession": "VCV000202236",
+   "title": "GRCh37/hg19 20p13(chr20:71023-2129746)x1",
+   "variant_type": "copy number loss",
+   "classification": "Pathogenic",
+   "review_status": "criteria provided, single submitter",
+   "last_evaluated": "2015/05/11 00:00",
+   "variation_set": [
+    "GRCh37/hg19 20p13(chr20:71023-2129746)x1"
+   ]
+  },
+  {
+   "uid": "161074",
+   "accession": "VCV000161074",
+   "title": "GRCh38/hg38 20p13(chr20:89939-1852477)x1",
+   "variant_type": "copy number loss",
+   "classification": "Pathogenic",
+   "review_status": "criteria provided, single submitter",
+   "last_evaluated": "2011/08/12 00:00",
+   "variation_set": [
+    "GRCh38/hg38 20p13(chr20:89939-1852477)x1"
+   ]
+  },
+  {
+   "uid": "155633",
+   "accession": "VCV000155633",
+   "title": "GRCh38/hg38 20p13(chr20:80927-1806080)x1",
+   "variant_type": "copy number loss",
+   "classification": "Likely pathogenic",
+   "review_status": "no assertion criteria provided",
+   "last_evaluated": "2014/07/18 00:00",
+   "variation_set": [
+    "GRCh38/hg38 20p13(chr20:80927-1806080)x1"
+   ]
+  },
+  {
+   "uid": "155359",
+   "accession": "VCV000155359",
+   "title": "GRCh38/hg38 20p13-11.23(chr20:80928-18688031)x3",
+   "variant_type": "copy number gain",
+   "classification": "Pathogenic",
+   "review_status": "no assertion criteria provided",
+   "last_evaluated": "2013/09/27 00:00",
+   "variation_set": [
+    "GRCh38/hg38 20p13-11.23(chr20:80928-18688031)x3"
+   ]
+  },
+  {
+   "uid": "154852",
+   "accession": "VCV000154852",
+   "title": "GRCh38/hg38 20p13(chr20:80106-1246891)x1",
+   "variant_type": "copy number loss",
+   "classification": "Likely pathogenic",
+   "review_status": "no assertion criteria provided",
+   "last_evaluated": "2012/10/24 00:00",
+   "variation_set": [
+    "GRCh38/hg38 20p13(chr20:80106-1246891)x1"
+   ]
+  },
+  {
+   "uid": "153731",
+   "accession": "VCV000153731",
+   "title": "GRCh38/hg38 20p13-11.1(chr20:80927-26324843)x3",
+   "variant_type": "copy number gain",
+   "classification": "Pathogenic",
+   "review_status": "no assertion criteria provided",
+   "last_evaluated": "2014/08/01 00:00",
+   "variation_set": [
+    "GRCh38/hg38 20p13-11.1(chr20:80927-26324843)x3"
+   ]
+  },
+  {
+   "uid": "152841",
+   "accession": "VCV000152841",
+   "title": "GRCh38/hg38 20p13-12.3(chr20:84402-6159078)x3",
+   "variant_type": "copy number gain",
+   "classification": "Pathogenic",
+   "review_status": "no assertion criteria provided",
+   "last_evaluated": "2011/04/30 00:00",
+   "variation_set": [
+    "GRCh38/hg38 20p13-12.3(chr20:84402-6159078)x3"
+   ]
+  },
+  {
+   "uid": "150785",
+   "accession": "VCV000150785",
+   "title": "GRCh38/hg38 20p13-12.3(chr20:80093-6386012)x3",
+   "variant_type": "copy number gain",
+   "classification": "Pathogenic",
+   "review_status": "no assertion criteria provided",
+   "last_evaluated": "2012/09/21 00:00",
+   "variation_set": [
+    "GRCh38/hg38 20p13-12.3(chr20:80093-6386012)x3"
+   ]
+  },
+  {
+   "uid": "150565",
+   "accession": "VCV000150565",
+   "title": "GRCh38/hg38 20p13(chr20:80093-1246766)x1",
+   "variant_type": "copy number loss",
+   "classification": "Pathogenic",
+   "review_status": "no assertion criteria provided",
+   "last_evaluated": "2012/09/21 00:00",
+   "variation_set": [
+    "GRCh38/hg38 20p13(chr20:80093-1246766)x1"
+   ]
+  },
+  {
+   "uid": "149704",
+   "accession": "VCV000149704",
+   "title": "GRCh38/hg38 20p13-12.1(chr20:80106-13029401)x3",
+   "variant_type": "copy number gain",
+   "classification": "Pathogenic",
+   "review_status": "no assertion criteria provided",
+   "last_evaluated": "2012/05/07 00:00",
+   "variation_set": [
+    "GRCh38/hg38 20p13-12.1(chr20:80106-13029401)x3"
+   ]
+  },
+  {
+   "uid": "146596",
+   "accession": "VCV000146596",
+   "title": "GRCh38/hg38 20p13-q13.33(chr20:99557-64277321)x3",
+   "variant_type": "copy number gain",
+   "classification": "Pathogenic",
+   "review_status": "no assertion criteria provided",
+   "last_evaluated": "2010/10/19 00:00",
+   "variation_set": [
+    "GRCh38/hg38 20p13-q13.33(chr20:99557-64277321)x3"
+   ]
+  },
+  {
+   "uid": "146529",
+   "accession": "VCV000146529",
+   "title": "GRCh38/hg38 20p13(chr20:89939-1494113)x1",
+   "variant_type": "copy number loss",
+   "classification": "Pathogenic",
+   "review_status": "no assertion criteria provided",
+   "last_evaluated": "2010/12/22 00:00",
+   "variation_set": [
+    "GRCh38/hg38 20p13(chr20:89939-1494113)x1"
+   ]
+  },
+  {
+   "uid": "144514",
+   "accession": "VCV000144514",
+   "title": "GRCh38/hg38 20p13-q11.1(chr20:80106-30227427)x3",
+   "variant_type": "copy number gain",
+   "classification": "Pathogenic",
+   "review_status": "no assertion criteria provided",
+   "last_evaluated": "2010/04/30 00:00",
+   "variation_set": [
+    "GRCh38/hg38 20p13-q11.1(chr20:80106-30227427)x3"
+   ]
+  },
+  {
+   "uid": "59191",
+   "accession": "VCV000059191",
+   "title": "GRCh38/hg38 20p13-11.23(chr20:89939-19071495)x3",
+   "variant_type": "copy number gain",
+   "classification": "Pathogenic",
+   "review_status": "criteria provided, single submitter",
+   "last_evaluated": "2011/08/12 00:00",
+   "variation_set": [
+    "GRCh38/hg38 20p13-11.23(chr20:89939-19071495)x3"
+   ]
+  },
+  {
+   "uid": "58945",
+   "accession": "VCV000058945",
+   "title": "GRCh38/hg38 20p13(chr20:121781-2290194)x1",
+   "variant_type": "copy number loss",
+   "classification": "Pathogenic",
+   "review_status": "criteria provided, single submitter",
+   "last_evaluated": "2011/08/12 00:00",
+   "variation_set": [
+    "GRCh38/hg38 20p13(chr20:121781-2290194)x1"
+   ]
+  },
+  {
+   "uid": "58943",
+   "accession": "VCV000058943",
+   "title": "GRCh38/hg38 20p13(chr20:89939-1770567)x1",
+   "variant_type": "copy number loss",
+   "classification": "Pathogenic",
+   "review_status": "criteria provided, single submitter",
+   "last_evaluated": "2011/08/12 00:00",
+   "variation_set": [
+    "GRCh38/hg38 20p13(chr20:89939-1770567)x1"
+   ]
+  },
+  {
+   "uid": "58942",
+   "accession": "VCV000058942",
+   "title": "GRCh38/hg38 20p13(chr20:89939-1939218)x1",
+   "variant_type": "copy number loss",
+   "classification": "Pathogenic",
+   "review_status": "criteria provided, single submitter",
+   "last_evaluated": "2011/08/12 00:00",
+   "variation_set": [
+    "GRCh38/hg38 20p13(chr20:89939-1939218)x1"
+   ]
+  },
+  {
+   "uid": "58941",
+   "accession": "VCV000058941",
+   "title": "GRCh38/hg38 20p13(chr20:89939-975656)x1",
+   "variant_type": "copy number loss",
+   "classification": "Pathogenic",
+   "review_status": "criteria provided, single submitter",
+   "last_evaluated": "2011/08/12 00:00",
+   "variation_set": [
+    "GRCh38/hg38 20p13(chr20:89939-975656)x1"
+   ]
+  },
+  {
+   "uid": "57514",
+   "accession": "VCV000057514",
+   "title": "GRCh38/hg38 20p13-11.21(chr20:89939-25697564)x3",
+   "variant_type": "copy number gain",
+   "classification": "Pathogenic",
+   "review_status": "criteria provided, single submitter",
+   "last_evaluated": "2011/08/12 00:00",
+   "variation_set": [
+    "GRCh38/hg38 20p13-11.21(chr20:89939-25697564)x3"
+   ]
+  },
+  {
+   "uid": "57354",
+   "accession": "VCV000057354",
+   "title": "GRCh38/hg38 20p13-11.23(chr20:89939-19146279)x3",
+   "variant_type": "copy number gain",
+   "classification": "Pathogenic",
+   "review_status": "criteria provided, single submitter",
+   "last_evaluated": "2011/08/12 00:00",
+   "variation_set": [
+    "GRCh38/hg38 20p13-11.23(chr20:89939-19146279)x3"
+   ]
+  },
+  {
+   "uid": "57307",
+   "accession": "VCV000057307",
+   "title": "GRCh38/hg38 20p13(chr20:89939-1028206)x3",
+   "variant_type": "copy number gain",
+   "classification": "Pathogenic",
+   "review_status": "criteria provided, single submitter",
+   "last_evaluated": "2011/08/12 00:00",
+   "variation_set": [
+    "GRCh38/hg38 20p13(chr20:89939-1028206)x3"
+   ]
+  },
+  {
+   "uid": "57188",
+   "accession": "VCV000057188",
+   "title": "GRCh38/hg38 20p13(chr20:89939-1360110)x1",
+   "variant_type": "copy number loss",
+   "classification": "Pathogenic",
+   "review_status": "criteria provided, single submitter",
+   "last_evaluated": "2011/08/12 00:00",
+   "variation_set": [
+    "GRCh38/hg38 20p13(chr20:89939-1360110)x1"
+   ]
+  },
+  {
+   "uid": "35265",
+   "accession": "VCV000035265",
+   "title": "GRCh38/hg38 20p13(chr20:89939-1852477)x1",
+   "variant_type": "copy number loss",
+   "classification": "Pathogenic",
+   "review_status": "no assertion criteria provided",
+   "last_evaluated": "2011/08/05 00:00",
+   "variation_set": [
+    "GRCh38/hg38 20p13(chr20:89939-1852477)x1"
+   ]
+  }
+ ]
+}
